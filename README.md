@@ -16,28 +16,36 @@ Lately a big part of my work is AI: agent workflows, RAG and MCP for commerce, p
 
 ### Stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Cgo%2Crust%2Creact%2Cnextjs%2Cremix%2Cnodejs%2Cgraphql%2Cpostgres%2Credis%2Cdocker%2Ckubernetes%2Caws%2Cgcp&theme=dark&perline=16">
-  <img alt="TypeScript, JavaScript, Python, Go, Rust, React, Next.js, Remix, Node.js, GraphQL, PostgreSQL, Redis, Docker, Kubernetes, AWS, GCP" src="https://skillicons.dev/icons?i=ts,js,python,go,rust,react,nextjs,remix,nodejs,graphql,postgres,redis,docker,kubernetes,aws,gcp&theme=light&perline=16">
-</picture>
+**Shopify**<br>
+<img src="./assets/stack-shopify.svg" alt="Shopify stack">
 
-**Shopify:** Plus, public app development (OAuth, billing, webhooks, App Store review), Functions, Checkout UI extensions, theme app extensions, Liquid / Online Store 2.0, Storefront and Admin GraphQL APIs, B2B, Markets, Hydrogen, Shopify CLI, Theme Kit, Gadget
+Plus, public apps (OAuth, billing, webhooks, App Store review), Functions, Checkout UI extensions, theme app extensions, Online Store 2.0, Storefront and Admin GraphQL APIs, B2B, Markets, Shopify CLI, Theme Kit
 
-**Languages:** TypeScript, JavaScript, Python, Go, Rust, PHP, SQL, Swift
+**Languages**<br>
+<img src="./assets/stack-languages.svg" alt="Languages stack">
 
-**Frontend:** React, Next.js, Remix, React Router, HTML, CSS, Sass, Tailwind
+**Frontend**<br>
+<img src="./assets/stack-frontend.svg" alt="Frontend stack">
 
-**Backend:** Node.js, Express, REST, GraphQL, gRPC, WebSocket / Socket.IO, RabbitMQ
+**Backend**<br>
+<img src="./assets/stack-backend.svg" alt="Backend stack">
 
-**Data:** PostgreSQL, MongoDB, MySQL, Redis, Supabase, Firebase, Prisma, Drizzle, TypeORM, pgvector
+**Data**<br>
+<img src="./assets/stack-data.svg" alt="Data stack">
 
-**AI:** OpenAI and Anthropic APIs, LangGraph, CrewAI, MCP, RAG, Hermes Agent, OpenClaw, Hugging Face, LoRA fine-tuning
+**AI**<br>
+<img src="./assets/stack-ai.svg" alt="AI stack">
 
-**Infra:** AWS, GCP, Docker, Kubernetes, Terraform, Ansible, GitHub Actions, Nginx, Hetzner, Heroku, Netlify, Vite, Webpack
+**Infra**<br>
+<img src="./assets/stack-infra.svg" alt="Infra stack">
 
-**Integrations:** Stripe and other payment gateways, Typesense, WhatsApp Business API, Twilio, Binance and Bybit APIs
+**Integrations**<br>
+<img src="./assets/stack-integrations.svg" alt="Integrations stack">
 
-**Process:** Git / GitFlow, unit tests and TDD, Agile, Jira, ClickUp, Asana, Sanity, Strapi
+**Tools**<br>
+<img src="./assets/stack-tools.svg" alt="Tools stack">
+
+GitFlow, unit tests and TDD, Agile / Scrum
 
 ### Background
 
