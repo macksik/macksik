@@ -20,17 +20,7 @@ I'm a **full-stack and Shopify engineer** with 5+ years shipping production e-co
 
 I use AI-native, spec-driven development every day: agentic workflows, RAG and MCP to automate boilerplate and code review, so the hard parts get the attention.
 
-```ts
-const maksym = {
-  focus:     ["Shopify Plus & Functions", "public Shopify apps", "headless commerce", "AI agents"],
-  frontend:  ["React", "Next.js", "Remix", "React Router", "Hydrogen"],
-  backend:   ["Node.js", "Express", "GraphQL", "gRPC", "WebSockets", "RabbitMQ"],
-  ai:        ["agentic AI", "RAG", "MCP", "LangGraph", "CrewAI", "OpenAI & Anthropic APIs"],
-  workflow:  ["spec-driven development", "TDD", "GitFlow", "Agile / Scrum"],
-  education: "B.Sc. Automation & Computer-Integrated Technologies — Lviv Polytechnic",
-  languages: ["Ukrainian", "English (B2)"],
-};
-```
+🎓 B.Sc. in Automation & Computer-Integrated Technologies, Lviv Polytechnic · 🗣️ Ukrainian, English (B2)
 
 ### 🚀 Featured work
 
