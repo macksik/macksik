@@ -17,7 +17,7 @@ Lately a big part of my work is AI: agent workflows, RAG and MCP for commerce, p
 ### Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,python,go,rust,react,nextjs,remix,nodejs,graphql,postgres,redis,docker,kubernetes,aws,gcp&theme=dark&perline=16">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Cgo%2Crust%2Creact%2Cnextjs%2Cremix%2Cnodejs%2Cgraphql%2Cpostgres%2Credis%2Cdocker%2Ckubernetes%2Caws%2Cgcp&theme=dark&perline=16">
   <img alt="TypeScript, JavaScript, Python, Go, Rust, React, Next.js, Remix, Node.js, GraphQL, PostgreSQL, Redis, Docker, Kubernetes, AWS, GCP" src="https://skillicons.dev/icons?i=ts,js,python,go,rust,react,nextjs,remix,nodejs,graphql,postgres,redis,docker,kubernetes,aws,gcp&theme=light&perline=16">
 </picture>
 
