@@ -1,4 +1,4 @@
-## Maksym Luka
+<img src="./assets/header.svg" alt="Maksym Luka, full-stack engineer" width="100%">
 
 Full-stack engineer working mostly on Shopify. I've been shipping e-commerce for international clients since 2021: Shopify Plus stores, public and custom apps, Shopify Functions, headless storefronts on Next.js, Remix and Hydrogen.
 
@@ -15,6 +15,11 @@ Lately a big part of my work is AI: agent workflows, RAG and MCP for commerce, p
 - **2D product photos to 3D models** shown on the product page; LoRA fine-tuning of Qwen for document generation.
 
 ### Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,python,go,rust,react,nextjs,remix,nodejs,graphql,postgres,redis,docker,kubernetes,aws,gcp&theme=dark&perline=16">
+  <img alt="TypeScript, JavaScript, Python, Go, Rust, React, Next.js, Remix, Node.js, GraphQL, PostgreSQL, Redis, Docker, Kubernetes, AWS, GCP" src="https://skillicons.dev/icons?i=ts,js,python,go,rust,react,nextjs,remix,nodejs,graphql,postgres,redis,docker,kubernetes,aws,gcp&theme=light&perline=16">
+</picture>
 
 **Shopify:** Plus, public app development (OAuth, billing, webhooks, App Store review), Functions, Checkout UI extensions, theme app extensions, Liquid / Online Store 2.0, Storefront and Admin GraphQL APIs, B2B, Markets, Hydrogen, Shopify CLI, Theme Kit, Gadget
 
