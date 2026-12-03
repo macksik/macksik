@@ -30,8 +30,12 @@ Plus, public apps (OAuth, billing, webhooks, App Store review), Functions, Check
 **Backend**<br>
 <img src="./assets/stack-backend.svg" alt="Backend stack">
 
+REST APIs, WebSockets, message queues
+
 **Data**<br>
 <img src="./assets/stack-data.svg" alt="Data stack">
+
+SQL, pgvector
 
 **AI**<br>
 <img src="./assets/stack-ai.svg" alt="AI stack">
