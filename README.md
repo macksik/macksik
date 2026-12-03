@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7c3aed&height=190&section=header&text=Maksym%20Luka&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Shopify%20Team%20Lead%20%C2%B7%20Full-Stack%20%C2%B7%20AI%20%2F%20LLM%20Engineer&descAlignY=58&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7c3aed&height=190&section=header&text=Maksym%20Luka&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Engineer%20%C2%B7%20Shopify%20%C2%B7%20AI%20%2F%20LLM&descAlignY=58&descSize=17" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=7C3AED&center=true&vCenter=true&width=640&lines=Building+Shopify+apps+%26+headless+storefronts;Shipping+AI+agents+for+e-commerce;Rust+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Liquid;Spec-driven%2C+AI-native+development" alt="Typing SVG" /></a>
 
@@ -15,13 +15,13 @@
 
 ### 👋 About me
 
-I'm a **full-stack engineer and Shopify Team Lead at Hallwil**, leading a team of 4–6 developers. I build commerce that goes beyond the theme editor: Shopify Plus, Functions, custom apps, headless storefronts — and, more and more, the **AI agents** that run on top of them.
+I'm a **full-stack engineer** who builds commerce that goes beyond the theme editor: Shopify Plus, Functions, custom apps, headless storefronts — and, more and more, the **AI agents** that run on top of them.
 
 I like systems that are reliable, observable and close to the metal — that shows up as Rust side projects, self-hosted infra and LLM pipelines that actually ship.
 
 ```ts
 const maksym = {
-  role:      ["Shopify Team Lead @ Hallwil", "Full-Stack Engineer"],
+  focus:     ["Shopify apps & Functions", "headless commerce", "AI agents", "applied ML"],
   shopify:   ["Plus", "Functions", "Markets", "Checkout & App extensions", "Hydrogen / Remix"],
   ai:        ["LLM agents", "RAG", "LoRA fine-tuning", "evals", "MCP"],
   systems:   ["Rust", "Docker", "self-hosted infra", "vector search"],
@@ -39,27 +39,50 @@ const maksym = {
 - 🦀 **Rust** — a vector database, desktop tools and agent runtimes for fun and learning
 - 📱 **Mobile** — native iOS apps (Swift) with on-device computer vision
 
+---
+
 ### 🛠️ Tech stack
 
-**Commerce**<br/>
-<img src="https://img.shields.io/badge/Shopify_Plus-95BF47?style=for-the-badge&logo=shopify&logoColor=white" height="40"/>
-<img src="https://img.shields.io/badge/Liquid-000000?style=for-the-badge&logo=shopify&logoColor=95BF47" height="40"/>
-<img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" height="40"/>
-<img src="https://img.shields.io/badge/Hydrogen-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" height="40"/>
+#### 🛍️ Shopify & commerce
+<img src="https://img.shields.io/badge/Shopify_Plus-95BF47?style=for-the-badge&logo=shopify&logoColor=white"/> <img src="https://img.shields.io/badge/Liquid-000000?style=for-the-badge&logo=shopify&logoColor=95BF47"/> <img src="https://img.shields.io/badge/Hydrogen-7AB55C?style=for-the-badge&logo=shopify&logoColor=white"/> <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white"/> <img src="https://img.shields.io/badge/Klaviyo-232426?style=for-the-badge&logo=klaviyo&logoColor=white"/> <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white"/>
 
-**Languages & frameworks**<br/>
-<img src="https://skillicons.dev/icons?i=ts,js,python,rust,swift,react,remix,nodejs,nextjs,tailwind,htmx&theme=dark" />
+- **Themes** — Online Store 2.0, Liquid, section/block architecture (Horizon-style), Dawn & Skeleton based builds, Core Web Vitals and accessibility work
+- **Apps** — Remix + Polaris embedded apps, App Bridge, theme app extensions, App Proxy, webhooks, Shopify billing API
+- **Functions & checkout** — Cart Transform, Discount and Delivery Functions (Rust/JS → Wasm), Checkout UI extensions, post-purchase
+- **APIs** — Admin & Storefront GraphQL, Customer Account API, metafields / metaobjects, bulk operations
+- **Headless** — Hydrogen / Remix storefronts on Oxygen, Markets & multi-currency, B2B portals and product customizers
+- **Integrations** — Klaviyo flows, Rebuy, ERP / 3PL connectors, Typesense search, Stripe
 
-**AI / ML**<br/>
-<img src="https://skillicons.dev/icons?i=pytorch&theme=dark" />
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" height="40"/>
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" height="40"/>
-<img src="https://img.shields.io/badge/MCP-111827?style=for-the-badge&logo=anthropic&logoColor=white" height="40"/>
-<img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white" height="40"/>
+#### ⚙️ Languages & backend
+<img src="https://skillicons.dev/icons?i=ts,js,python,rust,swift,nodejs,bun&theme=dark" />
 
-**Infra & tools**<br/>
-<img src="https://skillicons.dev/icons?i=docker,postgres,redis,cloudflare,vercel,linux,git,github,figma&theme=dark" />
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" height="40"/>
-<img src="https://img.shields.io/badge/Hetzner-D50C2D?style=for-the-badge&logo=hetzner&logoColor=white" height="40"/>
+- **TypeScript / Node.js** — REST & GraphQL APIs, queues and workers (BullMQ, QStash), Prisma / Drizzle
+- **Python** — FastAPI, data pipelines, ML tooling, Telegram bots
+- **Rust** — CLIs, a vector database, Tauri desktop apps, performance-critical services
+- **Swift / SwiftUI** — iOS apps with Vision / Core ML on-device inference
+
+#### 🎨 Frontend
+<img src="https://skillicons.dev/icons?i=react,remix,nextjs,tailwind,htmx,vite,html,css,figma&theme=dark" />
+
+- React, Remix and Next.js apps; HTMX for lightweight internal tools
+- Tailwind, design systems and Figma → code pipelines
+
+#### 🤖 AI / LLM engineering
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/> <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/> <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge&logoColor=white"/> <img src="https://img.shields.io/badge/Google_ADK-4285F4?style=for-the-badge&logo=google&logoColor=white"/> <img src="https://img.shields.io/badge/Vercel_AI_SDK-000000?style=for-the-badge&logo=vercel&logoColor=white"/> <img src="https://img.shields.io/badge/MCP-111827?style=for-the-badge&logo=anthropic&logoColor=white"/> <img src="https://img.shields.io/badge/Langfuse-0A0A0A?style=for-the-badge&logoColor=white"/> <img src="https://img.shields.io/badge/OpenRouter-6566F1?style=for-the-badge&logoColor=white"/> <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
+
+- **Agents** — multi-agent orchestration (LangGraph, CrewAI, ADK, A2A), tool calling, MCP servers & custom transports
+- **RAG** — pgvector, embeddings, hybrid search, chunking and re-ranking
+- **Fine-tuning** — LoRA / QLoRA on open models (Qwen, Gemma) with TRL and PEFT
+- **Evals & observability** — traces → regression evals, Langfuse, model routing by cost/quality tiers
+- **Local inference** — Ollama, quantized models on Apple Silicon
+
+#### ☁️ Infra & DevOps
+<img src="https://skillicons.dev/icons?i=docker,linux,postgres,redis,cloudflare,vercel,githubactions,git,github&theme=dark" />
+
+<img src="https://img.shields.io/badge/Hetzner-D50C2D?style=for-the-badge&logo=hetzner&logoColor=white"/> <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/> <img src="https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black"/> <img src="https://img.shields.io/badge/Upstash-00E9A3?style=for-the-badge&logo=upstash&logoColor=black"/>
+
+- Self-hosted stack on **Hetzner** with Docker Compose (n8n, Postgres + pgvector, Langfuse)
+- **Cloudflare** Workers / R2 / Pages, Vercel, Neon Postgres, Upstash Redis & QStash
+- CI/CD with GitHub Actions; automations and workflows in n8n
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%"/>
